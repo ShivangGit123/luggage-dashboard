@@ -1,0 +1,73 @@
+product_id,brand,title,size,color,material,selling_price,list_price,discount_pct,rating,review_count
+P001,Safari,Safari Polypropylene Set of 2 Trolley Bag - Maroon,Set of 2,Maroon,Polypropylene,2778,4481,38,3.8,1318
+P002,Safari,"Safari Nylon Large (28"") Trolley Bag - Red","Large (28"")",Red,Nylon,3154,3800,17,4.8,210
+P003,Safari,Safari Nylon Set of 3 Trolley Bag - Navy Blue,Set of 3,Navy Blue,Nylon,3955,4653,15,4.6,2380
+P004,Safari,Safari Polycarbonate Set of 2 Trolley Bag - Black,Set of 2,Black,Polycarbonate,3342,4127,19,4.7,2127
+P005,Safari,Safari Nylon Set of 2 Trolley Bag - Grey,Set of 2,Grey,Nylon,2213,3628,39,4.0,1347
+P006,Safari,"Safari Polycarbonate Cabin (20"") Trolley Bag - Red","Cabin (20"")",Red,Polycarbonate,2987,4268,30,4.4,2968
+P007,Safari,"Safari Polycarbonate Medium (24"") Trolley Bag - Grey","Medium (24"")",Grey,Polycarbonate,3563,4881,27,4.2,1443
+P008,Safari,Safari Polypropylene Set of 2 Trolley Bag - Grey,Set of 2,Grey,Polypropylene,3546,4273,17,4.2,114
+P009,Safari,"Safari ABS Cabin (20"") Trolley Bag - Grey","Cabin (20"")",Grey,ABS,3882,4362,11,3.8,1580
+P010,Safari,"Safari Nylon Medium (24"") Trolley Bag - Navy Blue","Medium (24"")",Navy Blue,Nylon,2949,4836,39,4.1,1075
+P011,Safari,Safari ABS Set of 2 Trolley Bag - Black,Set of 2,Black,ABS,2839,3786,25,4.3,871
+P012,Safari,"Safari Nylon Medium (24"") Trolley Bag - Black","Medium (24"")",Black,Nylon,3329,4268,22,4.7,1260
+P013,Skybags,Skybags Polycarbonate Set of 3 Trolley Bag - Black,Set of 3,Black,Polycarbonate,2427,3623,33,3.4,1242
+P014,Skybags,"Skybags Nylon Large (28"") Trolley Bag - Black","Large (28"")",Black,Nylon,2968,3298,10,3.7,458
+P015,Skybags,Skybags Polypropylene Set of 3 Trolley Bag - Navy Blue,Set of 3,Navy Blue,Polypropylene,2016,3200,37,4.0,582
+P016,Skybags,Skybags Nylon Set of 3 Trolley Bag - Red,Set of 3,Red,Nylon,2037,3183,36,4.2,1650
+P017,Skybags,"Skybags Polycarbonate Cabin (20"") Trolley Bag - Red","Cabin (20"")",Red,Polycarbonate,3171,3604,12,4.0,2894
+P018,Skybags,"Skybags Polypropylene Large (28"") Trolley Bag - Black","Large (28"")",Black,Polypropylene,2363,2918,19,4.4,1564
+P019,Skybags,"Skybags Nylon Large (28"") Trolley Bag - Black","Large (28"")",Black,Nylon,2687,3089,13,3.8,2876
+P020,Skybags,"Skybags Nylon Large (28"") Trolley Bag - Maroon","Large (28"")",Maroon,Nylon,2996,3567,16,4.0,1802
+P021,Skybags,"Skybags Nylon Large (28"") Trolley Bag - Olive Green","Large (28"")",Olive Green,Nylon,2769,3551,22,3.7,875
+P022,Skybags,Skybags Nylon Set of 2 Trolley Bag - Grey,Set of 2,Grey,Nylon,1771,2904,39,3.8,1434
+P023,Skybags,"Skybags Polycarbonate Medium (24"") Trolley Bag - Grey","Medium (24"")",Grey,Polycarbonate,2502,2780,10,4.2,2760
+P024,Skybags,Skybags Polycarbonate Set of 2 Trolley Bag - Maroon,Set of 2,Maroon,Polycarbonate,2349,2764,15,3.5,1559
+P025,American Tourister,"American Tourister ABS Large (28"") Trolley Bag - Black","Large (28"")",Black,ABS,3145,4369,28,3.8,1711
+P026,American Tourister,"American Tourister Polycarbonate Cabin (20"") Trolley Bag - Grey","Cabin (20"")",Grey,Polycarbonate,2628,4044,35,3.9,643
+P027,American Tourister,American Tourister Polypropylene Set of 2 Trolley Bag - Olive Green,Set of 2,Olive Green,Polypropylene,3654,4939,26,4.0,1839
+P028,American Tourister,"American Tourister Polypropylene Cabin (20"") Trolley Bag - Black","Cabin (20"")",Black,Polypropylene,3723,5319,30,4.1,1787
+P029,American Tourister,"American Tourister Nylon Medium (24"") Trolley Bag - Olive Green","Medium (24"")",Olive Green,Nylon,3492,5136,32,3.9,846
+P030,American Tourister,American Tourister ABS Set of 3 Trolley Bag - Grey,Set of 3,Grey,ABS,4176,5221,20,4.3,2879
+P031,American Tourister,"American Tourister Nylon Cabin (20"") Trolley Bag - Black","Cabin (20"")",Black,Nylon,3720,4961,25,4.1,2035
+P032,American Tourister,"American Tourister Polypropylene Large (28"") Trolley Bag - Navy Blue","Large (28"")",Navy Blue,Polypropylene,3965,5585,29,3.9,2991
+P033,American Tourister,American Tourister Polycarbonate Set of 2 Trolley Bag - Black,Set of 2,Black,Polycarbonate,3974,4732,16,3.9,2278
+P034,American Tourister,"American Tourister Polypropylene Medium (24"") Trolley Bag - Red","Medium (24"")",Red,Polypropylene,3429,5276,35,4.0,703
+P035,American Tourister,"American Tourister Nylon Cabin (20"") Trolley Bag - Grey","Cabin (20"")",Grey,Nylon,4004,4449,10,4.2,2136
+P036,American Tourister,"American Tourister Polypropylene Cabin (20"") Trolley Bag - Red","Cabin (20"")",Red,Polypropylene,4762,5412,12,4.3,483
+P037,VIP,"VIP Polypropylene Cabin (20"") Trolley Bag - Grey","Cabin (20"")",Grey,Polypropylene,3538,4067,13,3.9,2637
+P038,VIP,"VIP Polycarbonate Cabin (20"") Trolley Bag - Red","Cabin (20"")",Red,Polycarbonate,2099,2727,23,4.1,417
+P039,VIP,"VIP Polypropylene Medium (24"") Trolley Bag - Olive Green","Medium (24"")",Olive Green,Polypropylene,2999,3658,18,3.4,1607
+P040,VIP,"VIP Nylon Large (28"") Trolley Bag - Black","Large (28"")",Black,Nylon,2795,3538,21,3.8,1034
+P041,VIP,"VIP Polypropylene Large (28"") Trolley Bag - Olive Green","Large (28"")",Olive Green,Polypropylene,1878,3080,39,3.8,2565
+P042,VIP,"VIP ABS Large (28"") Trolley Bag - Red","Large (28"")",Red,ABS,2901,3224,10,3.9,2411
+P043,VIP,"VIP Nylon Cabin (20"") Trolley Bag - Maroon","Cabin (20"")",Maroon,Nylon,2707,3760,28,4.2,96
+P044,VIP,VIP ABS Set of 2 Trolley Bag - Grey,Set of 2,Grey,ABS,2865,4093,30,3.9,2645
+P045,VIP,"VIP Polycarbonate Large (28"") Trolley Bag - Grey","Large (28"")",Grey,Polycarbonate,2537,4092,38,3.9,779
+P046,VIP,"VIP Polypropylene Cabin (20"") Trolley Bag - Grey","Cabin (20"")",Grey,Polypropylene,2148,3160,32,3.8,1264
+P047,VIP,"VIP Polycarbonate Large (28"") Trolley Bag - Navy Blue","Large (28"")",Navy Blue,Polycarbonate,2268,3288,31,4.0,705
+P048,VIP,"VIP ABS Medium (24"") Trolley Bag - Red","Medium (24"")",Red,ABS,2947,3983,26,4.3,325
+P049,Aristocrat,Aristocrat Polypropylene Set of 3 Trolley Bag - Navy Blue,Set of 3,Navy Blue,Polypropylene,1819,2493,27,3.9,764
+P050,Aristocrat,Aristocrat Nylon Set of 2 Trolley Bag - Black,Set of 2,Black,Nylon,2098,2798,25,4.9,2781
+P051,Aristocrat,Aristocrat Polypropylene Set of 2 Trolley Bag - Red,Set of 2,Red,Polypropylene,1841,2069,11,3.7,933
+P052,Aristocrat,"Aristocrat ABS Large (28"") Trolley Bag - Black","Large (28"")",Black,ABS,1628,2626,38,3.4,2277
+P053,Aristocrat,"Aristocrat ABS Medium (24"") Trolley Bag - Navy Blue","Medium (24"")",Navy Blue,ABS,1871,2310,19,3.6,2571
+P054,Aristocrat,Aristocrat Nylon Set of 3 Trolley Bag - Black,Set of 3,Black,Nylon,2268,2871,21,4.0,84
+P055,Aristocrat,Aristocrat Polycarbonate Set of 2 Trolley Bag - Olive Green,Set of 2,Olive Green,Polycarbonate,1371,2249,39,4.3,2783
+P056,Aristocrat,Aristocrat Nylon Set of 3 Trolley Bag - Navy Blue,Set of 3,Navy Blue,Nylon,2023,2811,28,3.9,736
+P057,Aristocrat,"Aristocrat ABS Large (28"") Trolley Bag - Grey","Large (28"")",Grey,ABS,1826,2124,14,4.2,1744
+P058,Aristocrat,"Aristocrat Polycarbonate Medium (24"") Trolley Bag - Navy Blue","Medium (24"")",Navy Blue,Polycarbonate,1535,2517,39,3.5,1221
+P059,Aristocrat,"Aristocrat Polycarbonate Cabin (20"") Trolley Bag - Maroon","Cabin (20"")",Maroon,Polycarbonate,1691,2729,38,3.8,2917
+P060,Aristocrat,Aristocrat Nylon Set of 3 Trolley Bag - Red,Set of 3,Red,Nylon,1908,2651,28,4.2,1076
+P061,Nasher Miles,"Nasher Miles ABS Cabin (20"") Trolley Bag - Maroon","Cabin (20"")",Maroon,ABS,2844,3743,24,4.3,2345
+P062,Nasher Miles,"Nasher Miles Polypropylene Medium (24"") Trolley Bag - Maroon","Medium (24"")",Maroon,Polypropylene,2576,4224,39,5.0,1837
+P063,Nasher Miles,Nasher Miles ABS Set of 3 Trolley Bag - Navy Blue,Set of 3,Navy Blue,ABS,4665,5363,13,4.4,2889
+P064,Nasher Miles,"Nasher Miles Nylon Large (28"") Trolley Bag - Navy Blue","Large (28"")",Navy Blue,Nylon,4461,5188,14,4.3,595
+P065,Nasher Miles,"Nasher Miles Nylon Medium (24"") Trolley Bag - Black","Medium (24"")",Black,Nylon,2993,4677,36,4.6,2507
+P066,Nasher Miles,"Nasher Miles Polycarbonate Cabin (20"") Trolley Bag - Black","Cabin (20"")",Black,Polycarbonate,3956,4601,14,4.7,1371
+P067,Nasher Miles,"Nasher Miles Polycarbonate Large (28"") Trolley Bag - Black","Large (28"")",Black,Polycarbonate,3840,4801,20,4.5,2976
+P068,Nasher Miles,"Nasher Miles ABS Medium (24"") Trolley Bag - Maroon","Medium (24"")",Maroon,ABS,2963,4858,39,4.2,497
+P069,Nasher Miles,"Nasher Miles Polypropylene Large (28"") Trolley Bag - Black","Large (28"")",Black,Polypropylene,2655,3793,30,4.6,808
+P070,Nasher Miles,Nasher Miles Polycarbonate Set of 3 Trolley Bag - Maroon,Set of 3,Maroon,Polycarbonate,3960,4605,14,4.3,2584
+P071,Nasher Miles,"Nasher Miles Polypropylene Large (28"") Trolley Bag - Black","Large (28"")",Black,Polypropylene,3174,4349,27,4.5,2790
+P072,Nasher Miles,Nasher Miles Polycarbonate Set of 3 Trolley Bag - Grey,Set of 3,Grey,Polycarbonate,3300,4854,32,3.9,2344
